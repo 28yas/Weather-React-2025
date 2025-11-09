@@ -1,0 +1,32 @@
+.weather-card {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 16px;
+    width: 250px;
+    text-align: center;
+    margin: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+}
+
+.weather-card:hover {
+    transform: translateY(-5px);
+}
+
+.weather-card h3 {
+    margin: 0 0 8px 0;
+    font-size: 1.2rem;
+    color: #1e3a8a; /* Changé de blue à une couleur plus spécifique */
+}
+
+.weather-card p {
+    margin: 4px 0;
+    font-size: 1rem;
+}
+
+.weather-card img {
+    width: 80px; /* Réduction de la taille */
+    height: 80px; /* Réduction de la taille */
+    object-fit: contain; /* Ajout pour bien afficher l'icône */
+}
+  
